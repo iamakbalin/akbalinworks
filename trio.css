@@ -1,0 +1,114 @@
+/* LiteHall, Lite Invest, Trading Immersion */
+.tcRow{display:grid;grid-column:1/-1;order:15;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}
+.tcRow .pfWork{aspect-ratio:var(--ratio)}
+.tcRow .pfArt>img{width:100%;height:100%;position:absolute;object-fit:cover}
+.tcRow strong,.tcRow small{position:absolute;z-index:1}
+.tcRow small{font-size:3.2cqw;letter-spacing:-.02em}
+.pf-litehall .pfArt{background:#211b16}
+.pf-litehall .pfArt:after,.pf-immersion .pfArt:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#100b0766,#120e0955 65%,#140d0666)}
+.pf-litehall .pfArt strong{font-size:16cqw;font-weight:500;letter-spacing:-.085em;top:34%}
+.pf-litehall .pfArt strong:after{content:'';display:inline-block;background:#ff6828;width:2.4cqw;height:2.4cqw;border-radius:50%;margin-left:.055em}
+.pf-litehall small{top:61%}
+.pf-liteinvest .pfArt{background:radial-gradient(ellipse at 48% 90%,#aba6f5,transparent 71%),linear-gradient(140deg,#f9f8ff,#d6d4fb);color:#1b1557}
+.pf-liteinvest .pfArt img{width:86%;height:auto;object-fit:contain;top:22%;left:7%}
+.pf-liteinvest .pfArt strong{font-size:10cqw;top:9%;font-weight:650;letter-spacing:-.066em}
+.pf-immersion .pfArt{background:#121c27}
+.pf-immersion .pfArt img{height:110%;top:-5%;object-position:center 43%}
+.pf-immersion .pfArt:after{background:linear-gradient(180deg,transparent 23%,#040c2144 52%,#03143ae8)}
+.pf-immersion .pfArt strong{font-size:9.6cqw;bottom:10%;left:7%;text-transform:uppercase;line-height:.95;letter-spacing:-.053em}
+@media(max-width:680px){.tcRow{grid-template-columns:minmax(0,1fr)}}
+.tc{--accent:#ee6a28;--stage:linear-gradient(145deg,#fae5cb,#f4a36a);--curve:clamp(16px,2vw,30px);margin-bottom:clamp(32px,5vw,70px)}
+.tc-liteinvest{--accent:#9790ff;--stage:radial-gradient(ellipse at 60% 0%,#f0efff,transparent 78%),linear-gradient(125deg,#d9d5ff,#9d94ea)}
+.tc-immersion{--accent:#4287ff;--stage:linear-gradient(125deg,#092875,#2566ed 62%,#8bc5ff)}
+.tc header,.tc-litehall .tcNote{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin:clamp(35px,5vw,74px) 2% clamp(28px,4vw,55px)}
+.tcType{color:var(--mid);display:inline-flex;align-items:center;gap:.56em;font-size:clamp(14px,1.3vw,18px)}
+.tcType:before{content:'';width:.62em;height:.62em;border-radius:50%;background:var(--accent)}
+.case .tc h1{font-size:clamp(44px,7vw,98px);margin:14px 0 0;letter-spacing:-.075em;font-weight:600;line-height:.97}
+.case .tc-immersion h1{font-size:clamp(43px,6.1vw,86px)}
+.tc p{font-size:clamp(17px,1.59vw,22px);line-height:1.46;color:var(--mid);text-wrap:pretty;letter-spacing:-.028em}
+.tcShow{position:relative;isolation:isolate;border-radius:var(--curve);background:var(--stage);overflow:hidden;aspect-ratio:1.49}
+.tc-liteinvest .tcShow{aspect-ratio:1.75}
+.tcShow button{position:absolute;box-shadow:0 2vw 5vw #21183235,0 1px 5px #1112}
+.tcZoom{display:block;cursor:zoom-in;position:relative;transition:transform .35s}
+.tcZoom img{width:100%;border-radius:inherit}
+.tcZoom span{display:grid;place-items:center;position:absolute;right:9px;bottom:9px;width:34px;height:34px;border-radius:50%;background:#000c;color:white;font-size:21px;line-height:1;transition:opacity .2s}
+.tcDesk{width:68%;left:4.5%;top:50%;transform:translateY(-50%);border-radius:1vw}
+.tcMob{width:20%;right:4.5%;top:50%;transform:translateY(-50%);background:#fff;border:clamp(2px,.34vw,5px) solid #191a23;border-radius:2.1vw;overflow:hidden}
+.tc-liteinvest .tcMob{width:19%;right:5%}
+.tcBar{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:clamp(13px,1.2vw,17px);margin:12px 1.5% 0;color:var(--mid)}
+.tcBar button{padding:10px 0;color:var(--fg);text-align:right}
+.tcBar button:hover{text-decoration:underline;text-underline-offset:.25em}
+.tcDemo{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin-top:clamp(40px,6vw,86px)}
+.tcNote{padding:0 0 0 4%}
+.tc h2{font-size:clamp(32px,4.2vw,62px);line-height:1.03;font-weight:600;letter-spacing:-.061em;text-wrap:balance}
+.tcNote p{margin:1.25em 0 1.5em}
+.tcOptions{display:flex;gap:7px;flex-wrap:wrap}
+.tcOptions button{font-size:clamp(14px,1.14vw,17px);background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:40px;padding:.73em 1.1em;transition:background .22s}
+.tcOptions button:hover{border-color:var(--mid)}
+.tcOptions button[aria-pressed=true]{color:var(--bg);background:var(--fg)}
+.tcDetail{font-size:clamp(15px,1.3vw,19px);margin-top:1.25em;min-height:4.6em;max-width:29em;text-wrap:pretty}
+.tcStage{background:var(--stage);padding:7%;border-radius:var(--curve);display:grid;place-items:center}
+.tc-liteinvest .tcStage{background:radial-gradient(ellipse at 100% 0%,#b0a7fd,transparent 75%),#44399d}
+.tc-liteinvest .tcPreview{width:min(65%,315px)}
+.tc-liteinvest .tcCurrent{border-radius:clamp(18px,2vw,31px);border:4px solid #09091a;box-shadow:0 12px 34px #14133977;overflow:hidden;background:#191739}
+.tc-liteinvest .tcCurrent img{aspect-ratio:390/844}
+.tc-immersion .tcPreview{width:min(92%,390px);aspect-ratio:390/638;display:grid;place-items:center}
+.tc-immersion .tcCurrent{width:100%;border-radius:25px}
+.tc-litehall .tcDemo{display:block}
+.tc-litehall .tcNote{padding:0;margin-bottom:26px;gap:26px 5%}
+.tc-litehall .tcNote p{margin:0}
+.tc-litehall .tcOptions{grid-column:1/-1}
+.tc-litehall .tcStage{padding:4%;background:#f2f1ef;grid-template-columns:42fr 55fr;gap:4%;color:#191713}
+.tcPlan{position:relative;width:100%;border-radius:12px;overflow:hidden}
+.tcPlan img{width:100%;filter:grayscale(1) contrast(1.32)}
+.tcPlan button{position:absolute;border:2px solid transparent;transition:background .22s}
+.tcPlan button:hover{background:#fd5c171a}
+.tcPlan button[aria-pressed=true]{background:#ff722a2e;border-color:#e65313}
+.tc-litehall .tcCurrent{width:100%;border-radius:12px;background:#d1ccc8;overflow:hidden}
+.tc-litehall .tcCurrent img{aspect-ratio:692/360;object-fit:cover}
+.tcRoom{display:grid;gap:.35em;font-size:clamp(14px,1.25vw,18px);margin-top:1.15em}
+.tcRoom b{font-size:1.5em;letter-spacing:-.045em}
+.tcRoom span{color:#5d5a56}
+body:has(.tcViewer[open]){overflow:hidden}
+.tcViewer{position:fixed;inset:0;padding:0;margin:auto;border:0;background:transparent;color:#fff;width:96vw;height:96dvh;max-height:96dvh;max-width:96vw}
+.tcViewer::backdrop{background:#07070af5}
+.tcViewer>div:first-child{display:flex;justify-content:flex-end;align-items:center;gap:12px;height:56px}
+.tcViewer button{color:white;border-radius:32px;background:#333;height:42px}
+.tcFit{padding:0 18px;font-size:15px}
+.tcClose{width:42px;font-size:26px}
+.tcScroll{display:flex;height:calc(100% - 60px);overflow:auto;overscroll-behavior:contain}
+.tcScroll img{margin:auto;max-height:100%;object-fit:contain}
+.tcScroll.tcLarge img{max-width:none;max-height:none;min-width:145%;flex:none}
+@media(hover:hover){
+.tcZoom span{opacity:0}
+.tcZoom:is(:hover,:focus-visible) span{opacity:1}
+.tcShow button:hover{transform:translateY(-51%)}
+}
+@media(max-width:760px){
+.tc header,.tcDemo,.tc-litehall .tcNote{grid-template-columns:minmax(0,1fr);gap:20px}
+.tc header{margin:34px 3% 26px}
+.tc h1{max-width:100%}
+.tcNote{padding:0 3%}
+.tcNote p{margin:1em 0 1.25em}
+.tcDetail{min-height:3.95em;margin-top:1em}
+.tc-litehall .tcNote{padding:0 1%}
+.tc-litehall .tcStage{grid-template-columns:minmax(0,1fr);gap:16px}
+.tcPlan{max-width:440px}
+.tc-litehall .tcPreview{width:100%}
+.tcRoom{min-height:5.7em;margin:11px 3% 0}
+.tcZoom span{width:24px;height:24px;font-size:15px;right:5px;bottom:5px}
+.tcBar{margin:6px 2% 0}
+.tcOptions{gap:6px}
+.tcOptions button{padding:.69em .94em}
+.tcShow,.tc-liteinvest .tcShow{aspect-ratio:1.14}
+.tcShow .tcDesk{left:4%;width:81%;top:44%;border-radius:2vw}
+.tcShow .tcMob{right:4%;width:26%;top:auto;bottom:6%;transform:none;border-radius:3vw}
+.tc-liteinvest .tcShow .tcDesk{top:39%}
+.tc-liteinvest .tcShow .tcMob{width:28%}
+.tc-immersion .tcShow .tcMob{width:29%}
+.tcShow .tcDesk span{right:auto;left:6px}
+.tc-liteinvest .tcPreview{width:min(87%,310px)}
+.tc-immersion .tcPreview{width:min(100%,390px)}
+}
+@media(max-width:440px){.tcBar span{display:none}.tcBar button{text-align:left;font-size:15px}.tcDemo{margin-top:26px}.tc h2{font-size:33px}}
+@media(prefers-reduced-motion:reduce){.tc *,.tcRow *{transition:none!important}}
